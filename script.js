@@ -1,4 +1,4 @@
-let options = ["Meeting starts 5 minutes late", "Think outside the box", "Competitive makret", "Excellent question!", "Client focus", "Natural growth", "FREE SPACE", "Innovation", "Next level", "Empover", "Market leader", "Somebody forgots to unmute their microphone", "Can you hear me?", "Random background noise can be heard", "Game changer", "Added value", "Strong performance", "Leverage", "We can't hear you", "Cutting edge", "Restructuring", "Circular economy", "Go to market", "Core competency", "Digital transformation"];
+let options = ["Meeting starts 5 minutes late", "Think outside the box", "Competitive market", "Excellent question!", "Client focus", "Natural growth", "FREE SPACE", "Innovation", "Next level", "Empower", "Market leader", "Somebody forgot to unmute their microphone", "Can you hear me?", "Random background noise can be heard", "Game changer", "Added value", "Strong performance", "Leverage", "We can't hear you", "Cutting edge", "Restructuring", "Circular economy", "Go to market", "Core competency", "Digital transformation"];
 const ROW_COUNT = 5;
 const COLUMN_COUNT = 5;
 const SELECTED_CLASS = "selected";
